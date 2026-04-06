@@ -1,0 +1,25 @@
+body{
+  background:
+  linear-gradient(
+    140deg,
+    #050816,
+    #0b0f2f,
+    #120a3a,
+    #070b24
+  );
+}
+
+/* GLOBAL CONTAINER SYSTEM */
+
+.container{
+
+max-width:1300px;
+
+margin:auto;
+
+padding-left:clamp(20px,6vw,80px);
+
+padding-right:clamp(20px,6vw,80px);
+
+}
+

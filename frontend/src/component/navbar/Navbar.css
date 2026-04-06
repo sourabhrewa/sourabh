@@ -1,0 +1,87 @@
+/* Navbar background */
+.navbar {
+  background: linear-gradient(90deg, #496a87, #61a6aa, #14a0a8);
+  padding: 10px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Brand (logo/name) */
+.navbar-brand {
+  color: #fff !important;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+/* Nav links */
+.nav-link {
+  color: #ffffff !important;
+  margin: 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  
+    position: relative;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  color: #000 !important;
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 5px 10px;
+}
+
+/* Active link (optional if you use NavLink later) */
+.nav-link.active {
+  background-color: #966868;
+  color: #000 !important;
+  border-radius: 20px;
+}
+
+/* Offcanvas styling */
+.offcanvas {
+ background-color: #0c1946;
+}
+.btn-outline-success {
+  background: linear-gradient(90deg, #c73f46, #3fa986);
+  color: white !important;
+  border: none !important;
+  border-radius: 20px;
+}
+
+.btn-outline-success:hover {
+  background: linear-gradient(90deg, #8f2872, #0b0c0c);
+}
+
+.offcanvas-title {
+  font-weight: bold;
+
+}
+
+/* Mobile spacing */
+@media (max-width: 768px) {
+  .nav-link {
+    margin: 10px 0;
+  }
+}
+
+.nav-head{
+/* background:
+
+linear-gradient(
+
+135deg,
+
+#5ef2ff,
+
+#7c5cff
+
+);
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent; */
+
+color: #250d4a;
+}
