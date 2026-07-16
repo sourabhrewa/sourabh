@@ -36,7 +36,7 @@ const Aboutpage = () => {
             I love working on ideas that have the potential to shape the future and create a positive impact on humanity 🚀
           </p>
 
-                    <a href="/Sourabh_CV.pdf" className="download-btn mt-4" download={'Sourabh.pdf'}>
+                    <a href="/sourabh_resume.pdf" className="download-btn mt-4" download={'Sourabh.pdf'}>
      
             Download CV <FaDownload className="ms-2" />
           </a>
