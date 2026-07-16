@@ -29,7 +29,7 @@ function Profile() {
         <div className="profile-buttons">
 
 
-      <a href="/Sourabh_CV.pdf" download>
+      <a href="/sourabh_resume.pdf" download>
   <button className="cv-btn">
     Download CV
   </button>
@@ -44,7 +44,7 @@ function Profile() {
       {/* RIGHT SIDE IMAGE */}
       <div className="profile-right">
 
-        <img src="sourabh1.jpeg" alt="profile" />
+        <img src="sourabh14.jpeg" alt="profile" />
 
       </div>
 
